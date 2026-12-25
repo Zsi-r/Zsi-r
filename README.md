@@ -1,57 +1,57 @@
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C833%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C840%20hrs%2011%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-191%20hrs%2012%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-197%20hrs%2029%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Markdown                 17 hrs 28 mins      ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
-Python                   16 hrs 34 mins      █████░░░░░░░░░░░░░░░░░░░░   21.61 % 
-Go                       10 hrs 24 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
-Other                    8 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
-YAML                     5 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
+Markdown                 18 hrs 32 mins      ███████░░░░░░░░░░░░░░░░░░   26.34 % 
+Python                   16 hrs 8 mins       ██████░░░░░░░░░░░░░░░░░░░   22.93 % 
+Go                       7 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.30 % 
+Other                    7 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
+YAML                     3 hrs 55 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
 
 🔥 Editors: 
-Codebuddy Code           38 hrs 59 mins      █████████████░░░░░░░░░░░░   50.86 % 
-Codebuddycn              22 hrs 34 mins      ███████░░░░░░░░░░░░░░░░░░   29.45 % 
-VS Code                  14 hrs 14 mins      █████░░░░░░░░░░░░░░░░░░░░   18.58 % 
-Codex Vscode             51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+Codebuddy Code           39 hrs 30 mins      ██████████████░░░░░░░░░░░   56.13 % 
+Codebuddycn              20 hrs 23 mins      ███████░░░░░░░░░░░░░░░░░░   28.97 % 
+VS Code                  9 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
+Codex Vscode             48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
 
 💻 Operating System: 
-Linux                    76 hrs 1 min        █████████████████████████   99.18 % 
-Mac                      37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
+Linux                    69 hrs 59 mins      █████████████████████████   99.44 % 
+Mac                      23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 69 hrs 38 mins (90.85%)
+⏱ AI Coding Time: 65 hrs 18 mins (92.78%)
 
-✍️ 50,151 lines written by AI, 1,343 lines written by hand (97.39% AI-written)
+✍️ 45,217 lines written by AI, 1,018 lines written by hand (97.8% AI-written)
 
-🔤 157,642,318 Input Tokens, 18,095,262 Output Tokens
+🔤 131,542,396 Input Tokens, 16,884,544 Output Tokens
 
-💵 $15606.10 Estimated AI Cost This Week
+💵 $14415.51 Estimated AI Cost This Week
 
-🧠 343 AI Sessions, 1450 AI Prompts
+🧠 349 AI Sessions, 1339 AI Prompts
 
-DeepSeek                 48,946 lines        ███████████████████████░░   91.74 % 
-K                        2,345 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 % 
-M                        1,139 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
-Tencent Hy               850 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
-GLM                      38 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+DeepSeek                 43,915 lines        ███████████████████████░░   92.46 % 
+K                        2,345 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+Tencent Hy               850 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+M                        312 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+GLM                      38 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.39% of written lines came from AI
-📚 Verbose Prompter — average 2,079 characters per prompt
+🤖 AI-Driven — 97.8% of written lines came from AI
+📚 Verbose Prompter — average 2,615 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 4.24% of changed lines were hand-edited
+🚀 High AI Trust — 3.37% of changed lines were hand-edited
 ```
 
 
- Last Updated on 24/12/2026 23:09:23 UTC
+ Last Updated on 25/12/2026 23:06:48 UTC
 <!--END_SECTION:waka-->
 
