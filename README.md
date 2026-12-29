@@ -1,56 +1,56 @@
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C847%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C847%20hrs%2058%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-205%20hrs%2021%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-210%20hrs%209%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Markdown                 14 hrs 6 mins       ██████░░░░░░░░░░░░░░░░░░░   24.48 % 
-Python                   11 hrs 42 mins      █████░░░░░░░░░░░░░░░░░░░░   20.29 % 
-Other                    9 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.68 % 
-Go                       6 hrs 59 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
-YAML                     3 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+Markdown                 11 hrs              ██████░░░░░░░░░░░░░░░░░░░   22.93 % 
+Other                    10 hrs 8 mins       █████░░░░░░░░░░░░░░░░░░░░   21.14 % 
+Python                   8 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   18.69 % 
+Go                       6 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
+Vue                      2 hrs 45 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
 
 🔥 Editors: 
-Codebuddy Code           31 hrs 7 mins       █████████████░░░░░░░░░░░░   53.95 % 
-Codebuddycn              16 hrs 13 mins      ███████░░░░░░░░░░░░░░░░░░   28.11 % 
-VS Code                  9 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.28 % 
-Codex Vscode             23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+Codebuddy Code           27 hrs 7 mins       ██████████████░░░░░░░░░░░   56.53 % 
+Codebuddycn              13 hrs 25 mins      ███████░░░░░░░░░░░░░░░░░░   27.99 % 
+VS Code                  6 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.27 % 
+Codex Vscode             34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
 
 💻 Operating System: 
-Linux                    57 hrs 39 mins      █████████████████████████   100.00 % 
+Linux                    47 hrs 58 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 52 hrs 44 mins (91.47%)
+⏱ AI Coding Time: 43 hrs 41 mins (91.05%)
 
-✍️ 28,846 lines written by AI, 958 lines written by hand (96.79% AI-written)
+✍️ 25,398 lines written by AI, 665 lines written by hand (97.45% AI-written)
 
-🔤 75,184,511 Input Tokens, 13,092,376 Output Tokens
+🔤 50,006,003 Input Tokens, 10,165,237 Output Tokens
 
-💵 $11658.50 Estimated AI Cost This Week
+💵 $8745.08 Estimated AI Cost This Week
 
-🧠 205 AI Sessions, 994 AI Prompts
+🧠 177 AI Sessions, 761 AI Prompts
 
-DeepSeek                 27,841 lines        ██████████████████████░░░   88.81 % 
-K                        2,345 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
-Tencent Hy               850 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.71 % 
-M                        312 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.00 % 
+DeepSeek                 26,322 lines        ████████████████████████░   96.49 % 
+Tencent Hy               850 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+M                        107 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+K                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.79% of written lines came from AI
-📚 Verbose Prompter — average 2,305 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 4.83% of changed lines were hand-edited
+🤖 AI-Driven — 97.45% of written lines came from AI
+📚 Verbose Prompter — average 2,688 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 3.72% of changed lines were hand-edited
 ```
 
 
- Last Updated on 27/12/2026 22:32:59 UTC
+ Last Updated on 29/12/2026 02:01:50 UTC
 <!--END_SECTION:waka-->
 
